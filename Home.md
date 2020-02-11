@@ -12,8 +12,8 @@ Welcome to the laravel_training_pj_pub wiki!
    * [install](https://cloud.google.com/sdk/docs?hl=ja)
    * Project : jc-test-pj001
    * TimeZone : asia-northeast1-a
-   * コマンド
-     --認証情報がローカルに保存されているか確認
+   * コマンド<br>
+     --認証情報がローカルに保存されているか確認<br>
        gcloud auth list
      --有効なSDK構成のプロパティリストの表示
        gcloud config list
