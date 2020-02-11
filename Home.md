@@ -7,4 +7,4 @@ Welcome to the laravel_training_pj_pub wiki!
 
 2. DBへの接続設定
    * GCPへログインしSQLメニューの接続タブへグローバスIPアドレスの登録を行う
-     
+     ![GCP-接続](https://user-images.githubusercontent.com/60183320/74212415-70a89f00-4cd7-11ea-8935-912ac3b1db63.PNG)
