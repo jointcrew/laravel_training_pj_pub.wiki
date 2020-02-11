@@ -14,13 +14,13 @@ Welcome to the laravel_training_pj_pub wiki!
    * TimeZone : asia-northeast1-a
    * コマンド<br>
      --認証情報がローカルに保存されているか確認<br>
-       gcloud auth list
-     --有効なSDK構成のプロパティリストの表示
-       gcloud config list
-     --現在のCloud SDKインストールと有効なSDK構成に関する情報
-       gcloud info
-     --ヘルプ
-       gcloud help
-     --アプリケーションのデプロイ
-       gcloud app deploy
+       gcloud auth list<br>
+     --有効なSDK構成のプロパティリストの表示<br>
+       gcloud config list<br>
+     --現在のCloud SDKインストールと有効なSDK構成に関する情報<br>
+       gcloud info<br>
+     --ヘルプ<br>
+       gcloud help<br>
+     --アプリケーションのデプロイ<br>
+       gcloud app deploy<br>
 
