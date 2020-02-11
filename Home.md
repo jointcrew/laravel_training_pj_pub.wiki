@@ -4,3 +4,7 @@ Welcome to the laravel_training_pj_pub wiki!
    * [Gitコマンド](https://howpon.com/3663)を使えるようにする
    * [branch](e5520453f92dcd4274f1)の作成
    * [Git](https://git-scm.com/about)
+
+2. DBへの接続設定
+   * GCPへログインしSQLメニューの接続タブへグローバスIPアドレスの登録を行う
+     
