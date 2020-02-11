@@ -1,2 +1,6 @@
 Welcome to the laravel_training_pj_pub wiki!
 1. GitHubの[install](https://git-scm.com/downloads)
+   * 初期設定　[参考](https://qiita.com/taketakekaho/items/75161e1273dca98cb4e1)
+   * [Gitコマンド](https://howpon.com/3663)を使えるようにする
+   * [branch](e5520453f92dcd4274f1)の作成
+   * [Git](https://git-scm.com/about)
